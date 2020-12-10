@@ -19,3 +19,5 @@ that the agent should go on the graph. <br/>
 
 ## Example: <br/>
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up3/dmijzji4ormn.png" border="0" alt="GRAPH2" /></a>
+**My Score:** <br>
+<a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up2/2y2y5ge4jim4.png" border="0" alt="score" /></a>
